@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:25:45.915809+00:00",
+ "updated": "2026-11-30T18:58:09.364693+00:00",
  "events": [
   {
    "id": "Z698xZ5rZ16vqMp3OP",
@@ -116,35 +116,6 @@
    "priority": 0,
    "score": 44,
    "reasons": []
-  },
-  {
-   "id": "Z698xZ5rZ16veK0w09",
-   "onsale": "2026-11-30T15:00:00Z",
-   "source": "ticketmaster",
-   "name": "makko - LIEBE > HASS TOUR 2027",
-   "artist": "makko",
-   "support": [],
-   "date": "2027-12-05",
-   "time": "20:00:00",
-   "venue": "Raiffeisen Halle im Gasometer",
-   "venue_city": "Vienna",
-   "genre": "Hip-Hop/Rap",
-   "subgenre": "Hip-Hop/Rap",
-   "program": "Presented by Live Nation",
-   "min_price": null,
-   "max_price": null,
-   "currency": "",
-   "url": "https://www.ticketmaster.at/event/makko-liebe--hass-tour-2027-tickets/1093932917?language=en-us",
-   "spotify": "https://open.spotify.com/search/makko",
-   "youtube": "https://www.youtube.com/results?search_query=makko",
-   "city": "Vienna",
-   "city_emoji": "🏠",
-   "km": 0,
-   "priority": 0,
-   "score": 65,
-   "reasons": [
-    "major venue"
-   ]
   }
  ]
 }
