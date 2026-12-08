@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:01:54.550754+00:00",
+ "updated": "2026-12-08T18:04:12.015401+00:00",
  "events": [
   {
    "id": "Z698xZ5rZ1kuwOy4-",
@@ -30,6 +30,35 @@
    "priority": 0,
    "score": 44,
    "reasons": []
+  },
+  {
+   "id": "Z698xZ5rZ1k8sjZG-",
+   "onsale": "2026-12-10T11:00:00Z",
+   "source": "ticketmaster",
+   "name": "SOULY - BASSBABY TOUR 2027",
+   "artist": "Souly",
+   "support": [],
+   "date": "2027-11-21",
+   "time": "20:00:00",
+   "venue": "Raiffeisen Halle im Gasometer",
+   "venue_city": "Vienna",
+   "genre": "Hip-Hop/Rap",
+   "subgenre": "Hip-Hop/Rap",
+   "program": "presented by Goodlive Artists Please note that tickets for wheelchair users and people with severe disabilities whose disability ID has the \"B\" marker are not available through...",
+   "min_price": null,
+   "max_price": null,
+   "currency": "",
+   "url": "https://www.ticketmaster.at/event/souly-bassbaby-tour-2027-tickets/431700321?language=en-us",
+   "spotify": "https://open.spotify.com/intl-de/artist/1fImPZoBVjmYrBFzCHh0N3",
+   "youtube": "https://www.youtube.com/results?search_query=Souly",
+   "city": "Vienna",
+   "city_emoji": "🏠",
+   "km": 0,
+   "priority": 0,
+   "score": 65,
+   "reasons": [
+    "major venue"
+   ]
   }
  ]
 }
