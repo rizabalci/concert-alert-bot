@@ -1,32 +1,4 @@
 {
- "updated": "2026-12-15T01:21:10.294881+00:00",
- "events": [
-  {
-   "id": "Z698xZ5rZ16v0MqO1o",
-   "onsale": "2026-12-16T09:00:00Z",
-   "source": "ticketmaster",
-   "name": "Backstreet Boys: Into The Millennium - Homecoming",
-   "artist": "Backstreet Boys",
-   "support": [],
-   "date": "2027-06-26",
-   "time": "20:00:00",
-   "venue": "Ernst-Happel-Stadion",
-   "venue_city": "Vienna",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "program": "Presented by Live Nation Youth Protection: Children under 3 years of age are not permitted entry! Children between the ages of 3 and 14 may only enter when accompanied by a...",
-   "min_price": null,
-   "max_price": null,
-   "currency": "",
-   "url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
-   "spotify": "https://open.spotify.com/artist/5rSXSAkZ67PYJSvpUpkOr7",
-   "youtube": "https://www.youtube.com/user/bsbofficial",
-   "city": "Vienna",
-   "city_emoji": "🏠",
-   "km": 0,
-   "priority": 0,
-   "score": 44,
-   "reasons": []
-  }
- ]
+ "updated": "2026-12-16T02:11:15.516668+00:00",
+ "events": []
 }
