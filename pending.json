@@ -1,34 +1,4 @@
 {
- "updated": "2026-12-16T17:00:40.724186+00:00",
- "events": [
-  {
-   "id": "Z698xZQpZ16vba3vqV",
-   "onsale": "2026-12-18T11:00:00Z",
-   "source": "ticketmaster",
-   "name": "Ludovico Einaudi",
-   "artist": "Ludovico Einaudi",
-   "support": [],
-   "date": "2027-06-12",
-   "time": "18:00:00",
-   "venue": "TAURON Arena Kraków",
-   "venue_city": "Krakow",
-   "genre": "Classical",
-   "subgenre": "Classical/Vocal",
-   "program": "Service fee - is included in the ticket price. It depends on the ticket prices and the conditions agreed with the Organizer. Additional fees may be added to the ticket price if...",
-   "min_price": null,
-   "max_price": null,
-   "currency": "",
-   "url": "https://www.ticketmaster.pl/event/ludovico-einaudi-tickets/1609481774?language=en-us",
-   "spotify": "https://open.spotify.com/search/Ludovico%20Einaudi",
-   "youtube": "https://www.youtube.com/results?search_query=Ludovico%20Einaudi",
-   "city": "Krakow",
-   "city_emoji": "✈️",
-   "km": 420,
-   "priority": 2,
-   "score": 508,
-   "reasons": [
-    "watchlist"
-   ]
-  }
- ]
+ "updated": "2026-12-17T12:49:16.784797+00:00",
+ "events": []
 }
